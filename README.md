@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate developer focusing on the intersection of modern scalable web applications and artificial intelligence. And app development journey
+Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate developer focusing on the intersection of modern scalable web applications and artificial intelligence. 
 
 - 🎓 **Education:** Pursuing BCA with a specialization in **Artificial Intelligence & Machine Learning**.
 - 🚀 **Mission:** Building tools that are not only functionally powerful but aesthetically extraordinary.
@@ -61,13 +61,13 @@ Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate 
 
 **[🏙️ Cortex-City](https://github.com/devrahulin/Cortex-City)**  
 > *A cutting-edge traffic predictive digital twin simulator.*  
-> <sub> •  • </sub>
+> <sub>`Python` • `AI/ML` • `Simulation`</sub>
 
 <br>
 
 **[🛡️ AcousticGuard](https://github.com/devrahulin/AcousticGuard)**  
 > *Intelligent audio analysis and security system.*  
-> <sub> • </sub>
+> <sub>`Machine Learning` • `Audio Processing`</sub>
 
 <br>
 
