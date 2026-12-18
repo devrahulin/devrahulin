@@ -21,7 +21,6 @@ Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate 
 
 - 🎓 **Education:** Pursuing BCA with a specialization in **Artificial Intelligence & Machine Learning**.
 - 🚀 **Mission:** Building tools that are not only functionally powerful but aesthetically extraordinary.
-- 💡 **Focus Areas:** Deep Learning, Traffic Predictive Simulators, and Next.js Ecosystems.
 - 🎵 **Flagship Project:** [**RTunes (RahiTunes)**](https://r-tunes.vercel.app/) — Free, ad-free Android music player & streaming app with zero ads.
 
 
