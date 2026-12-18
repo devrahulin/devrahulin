@@ -46,31 +46,6 @@ Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate 
   </a>
 </div>
 <br />
-
----
-
-### 🏆 Featured Architectures
-
-<br>
-
-**[🎵 RTunes (RahiTunes) — Official Website](https://r-tunes.vercel.app/)**  
-> *Next-gen ad-free Android music streaming player. Over 100M+ songs, zero ads, bit-perfect DAC audio, and offline downloads.*  
-> <sub>🌐 [r-tunes.vercel.app](https://r-tunes.vercel.app/) • 📦 [APK Releases](https://github.com/devrahulin/RahiTunes)</sub>
-
-<br>
-
-**[🏙️ Cortex-City](https://github.com/devrahulin/Cortex-City)**  
-> *A cutting-edge traffic predictive digital twin simulator.*  
-> <sub>`Python` • `AI/ML` • `Simulation`</sub>
-
-<br>
-
-**[🛡️ AcousticGuard](https://github.com/devrahulin/AcousticGuard)**  
-> *Intelligent audio analysis and security system.*  
-> <sub>`Machine Learning` • `Audio Processing`</sub>
-
-<br>
-
 ---
 
 ### 📈 GitHub Analytics
