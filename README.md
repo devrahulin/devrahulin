@@ -13,7 +13,7 @@
   <a href="mailto:rahibladex@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
+
 
 ### 👨‍💻 About Me
 
@@ -24,7 +24,7 @@ Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate 
 - 💡 **Focus Areas:** Deep Learning, Traffic Predictive Simulators, and Next.js Ecosystems.
 - 🎵 **Flagship Project:** [**RTunes (RahiTunes)**](https://r-tunes.vercel.app/) — Free, ad-free Android music player & streaming app with zero ads.
 
----
+
 
 ### 🛠️ Tech Stack & Arsenal
 
@@ -46,7 +46,7 @@ Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate 
   </a>
 </div>
 <br />
----
+
 
 ### 📈 GitHub Analytics
 
@@ -55,4 +55,4 @@ Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devrahulin&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
----
+
