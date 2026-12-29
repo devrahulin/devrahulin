@@ -50,9 +50,7 @@ Welcome to my digital workspace! I'm an **AI & ML enthusiast** and a passionate 
 ### 📈 GitHub Analytics
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/devrahulin/devrahulin/stats-output/stats.svg" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devrahulin&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devrahulin&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devrahulin&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </div>
-
-
